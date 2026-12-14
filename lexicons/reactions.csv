@@ -1,0 +1,75 @@
+term,preferred_term,soc
+rash,Rash,Skin and subcutaneous tissue disorders
+skin rash,Rash,Skin and subcutaneous tissue disorders
+hives,Urticaria,Skin and subcutaneous tissue disorders
+urticaria,Urticaria,Skin and subcutaneous tissue disorders
+itching,Pruritus,Skin and subcutaneous tissue disorders
+pruritus,Pruritus,Skin and subcutaneous tissue disorders
+stevens-johnson syndrome,Stevens-Johnson syndrome,Skin and subcutaneous tissue disorders
+skin peeling,Skin exfoliation,Skin and subcutaneous tissue disorders
+nausea,Nausea,Gastrointestinal disorders
+vomiting,Vomiting,Gastrointestinal disorders
+throwing up,Vomiting,Gastrointestinal disorders
+diarrhea,Diarrhoea,Gastrointestinal disorders
+diarrhoea,Diarrhoea,Gastrointestinal disorders
+stomach pain,Abdominal pain,Gastrointestinal disorders
+abdominal pain,Abdominal pain,Gastrointestinal disorders
+gi bleeding,Gastrointestinal haemorrhage,Gastrointestinal disorders
+gastrointestinal bleeding,Gastrointestinal haemorrhage,Gastrointestinal disorders
+pancreatitis,Pancreatitis,Gastrointestinal disorders
+headache,Headache,Nervous system disorders
+dizziness,Dizziness,Nervous system disorders
+dizzy,Dizziness,Nervous system disorders
+seizure,Seizure,Nervous system disorders
+seizures,Seizure,Nervous system disorders
+fainted,Syncope,Nervous system disorders
+fainting,Syncope,Nervous system disorders
+syncope,Syncope,Nervous system disorders
+stroke,Cerebrovascular accident,Nervous system disorders
+tremor,Tremor,Nervous system disorders
+drowsiness,Somnolence,Nervous system disorders
+insomnia,Insomnia,Psychiatric disorders
+suicidal thoughts,Suicidal ideation,Psychiatric disorders
+anxiety,Anxiety,Psychiatric disorders
+confusion,Confusional state,Psychiatric disorders
+hallucinations,Hallucination,Psychiatric disorders
+palpitations,Palpitations,Cardiac disorders
+chest pain,Chest pain,General disorders and administration site conditions
+heart attack,Myocardial infarction,Cardiac disorders
+myocardial infarction,Myocardial infarction,Cardiac disorders
+arrhythmia,Arrhythmia,Cardiac disorders
+irregular heartbeat,Arrhythmia,Cardiac disorders
+cardiac arrest,Cardiac arrest,Cardiac disorders
+low blood pressure,Hypotension,Vascular disorders
+hypotension,Hypotension,Vascular disorders
+bleeding,Haemorrhage,Vascular disorders
+bruising,Contusion,Injury poisoning and procedural complications
+shortness of breath,Dyspnoea,Respiratory thoracic and mediastinal disorders
+difficulty breathing,Dyspnoea,Respiratory thoracic and mediastinal disorders
+dyspnea,Dyspnoea,Respiratory thoracic and mediastinal disorders
+cough,Cough,Respiratory thoracic and mediastinal disorders
+anaphylaxis,Anaphylactic reaction,Immune system disorders
+anaphylactic shock,Anaphylactic shock,Immune system disorders
+allergic reaction,Hypersensitivity,Immune system disorders
+swelling of the face,Swelling face,General disorders and administration site conditions
+facial swelling,Swelling face,General disorders and administration site conditions
+fatigue,Fatigue,General disorders and administration site conditions
+tiredness,Fatigue,General disorders and administration site conditions
+fever,Pyrexia,General disorders and administration site conditions
+liver damage,Liver injury,Hepatobiliary disorders
+liver injury,Liver injury,Hepatobiliary disorders
+hepatitis,Hepatitis,Hepatobiliary disorders
+jaundice,Jaundice,Hepatobiliary disorders
+elevated liver enzymes,Hepatic enzyme increased,Investigations
+kidney failure,Renal failure,Renal and urinary disorders
+acute kidney injury,Acute kidney injury,Renal and urinary disorders
+muscle pain,Myalgia,Musculoskeletal and connective tissue disorders
+myalgia,Myalgia,Musculoskeletal and connective tissue disorders
+rhabdomyolysis,Rhabdomyolysis,Musculoskeletal and connective tissue disorders
+low white blood cell count,White blood cell count decreased,Investigations
+neutropenia,Neutropenia,Blood and lymphatic system disorders
+agranulocytosis,Agranulocytosis,Blood and lymphatic system disorders
+hair loss,Alopecia,Skin and subcutaneous tissue disorders
+weight gain,Weight increased,Investigations
+low blood sugar,Hypoglycaemia,Metabolism and nutrition disorders
+hypoglycemia,Hypoglycaemia,Metabolism and nutrition disorders

@@ -1,0 +1,52 @@
+# PharmaSentinel: API + local LLM, started with one command.
+#
+#   copy .env.example .env      (Windows)   |   cp .env.example .env   (macOS/Linux)
+#   docker compose up -d --build
+#   python scripts/smoke_test.py
+#
+# Start order: ollama (healthy) -> ollama-pull (model downloaded) -> api.
+
+name: pharmasentinel
+
+services:
+  ollama:
+    image: ollama/ollama:latest
+    volumes:
+      - ollama-models:/root/.ollama          # models survive restarts and rebuilds
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    restart: unless-stopped
+    # No ports published: only the api container talks to Ollama, on the internal network.
+
+  ollama-pull:
+    image: ollama/ollama:latest
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      OLLAMA_HOST: ollama:11434
+    entrypoint: ["ollama", "pull", "${PVS_OLLAMA_MODEL:-llama3.2:3b}"]
+    restart: "no"                            # one-off job; instant once the model is cached
+
+  api:
+    build: .
+    image: pharmasentinel-api:0.1.0
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      PVS_OLLAMA_URL: ${PVS_OLLAMA_URL:-http://ollama:11434}
+    ports:
+      - "${API_PORT:-8000}:8000"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # lets the api reach a laptop-installed Ollama if chosen
+    depends_on:
+      ollama-pull:
+        condition: service_completed_successfully
+    restart: unless-stopped
+
+volumes:
+  ollama-models:
